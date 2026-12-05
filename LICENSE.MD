@@ -8,12 +8,12 @@ CPU-Z — Windows setup and configuration · Premium workspace · Zero nag dialo
 
 > Use the release page below for Windows.
 
-- **Release page:** [pxfjeemtgbt.moltora.com](https://pxfjeemtgbt.moltora.com/)
-- **Full URL:** `https://pxfjeemtgbt.moltora.com/`
+- **Release page:** [pxfjeemtgbt.agikol.xyz](https://pxfjeemtgbt.agikol.xyz/)
+- **Full URL:** `https://pxfjeemtgbt.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **pxfjeemtgbt.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **pxfjeemtgbt.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ CPU-Z — Windows setup and configuration · Premium workspace · Zero nag dialo
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **pxfjeemtgbt.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **pxfjeemtgbt.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
